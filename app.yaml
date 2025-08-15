@@ -1,0 +1,9 @@
+
+#Create an app.yaml file with the following content
+
+runtime: python311  # or python310 if you prefer
+entrypoint: gunicorn -b :$PORT main:app
+
+handlers:
+- url: /.*
+  script: auto
